@@ -1,0 +1,17 @@
+<IfModule mod_rewrite.c>
+    Options -Indexes
+
+    RewriteEngine On
+
+    # Non riscrivere le richieste già dirette a public/
+    RewriteCond %{REQUEST_URI} !^/gestionale/public/
+
+    # Tutto il resto va a public/
+    RewriteRule ^(.*)$ public/$1 [L]
+</IfModule>
+
+# Protezione extra per file sensibili
+<FilesMatch "^\.env">
+    Order allow,deny
+    Deny from all
+</FilesMatch>

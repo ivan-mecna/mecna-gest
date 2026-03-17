@@ -1,0 +1,26 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(php --version:*)",
+      "Bash(composer:*)",
+      "Bash(node --version:*)",
+      "Bash(npm --version:*)",
+      "Bash(dir C:laragonwwwmagazzino-officinaroutes)",
+      "Bash(test:*)",
+      "Bash(dir:*)",
+      "Bash(php artisan config:clear:*)",
+      "Bash(php artisan:*)",
+      "Bash(php artisan view:clear:*)",
+      "Bash(export PATH=\"$PATH:/c/laragon/bin/php/php8.3.14\")",
+      "Bash(export PATH=\"$PATH:/c/laragon/bin/php/php-8.3.30-Win32-vs16-x64\")",
+      "Bash(ls -la \"c:\\\\Users\\\\Ivan\\\\Mecna\\\\Mecna - Documenti\\\\MATERIALE TECNICO\\\\11 - SOFTWARE, BACKUP E TOOLS\\\\CALCOLATORI MECNA\\\\DB MAGAZZINO\\\\magazzino-officina\\\\resources\\\\views\"\" 2>/dev/null || echo \"Layout directory not found \")",
+      "Bash(PHP=\"/c/laragon/bin/php/php-8.3.30-Win32-vs16-x64/php.exe\":*)",
+      "Bash(COMPOSER=\"/c/laragon/bin/composer/composer.phar\")",
+      "Bash(\"$PHP\" \"$COMPOSER\" require laravel/breeze --dev)",
+      "Bash(/c/laragon/bin/php/php-8.3.30-Win32-vs16-x64/php.exe:*)",
+      "Bash(chmod:*)",
+      "Bash(python -c:*)",
+      "Bash(pip install:*)"
+    ]
+  }
+}
